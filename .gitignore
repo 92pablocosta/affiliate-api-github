@@ -8,3 +8,7 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Environmnent
+.env
+!.env.example
