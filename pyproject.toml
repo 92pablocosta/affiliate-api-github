@@ -1,0 +1,22 @@
+[project]
+name = "affiliate-api-github"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Pablo Costa", email = "92pablocosta@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.1",
+    "httpx>=0.29.0",
+    "requests>=2.34.2",
+    "uvicorn>=0.57.0",
+]
+
+[project.scripts]
+affiliate-api-github = "affiliate_api_github:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
